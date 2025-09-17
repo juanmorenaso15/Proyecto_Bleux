@@ -359,3 +359,176 @@ footer .icon {
 }
 
 
+@media (max-width: 1200px) {
+    header {
+        padding: 20px 100px;
+    }
+
+    footer {
+        gap: 200px;
+    }
+}
+
+@media (max-width: 992px) {
+    header {
+        padding: 20px 50px;
+    }
+
+    .parte-principal {
+        flex-direction: column;
+        height: auto;
+    }
+
+    .principal1,
+    .principal2 {
+        width: 100%;
+        height: auto;
+        min-height: 50vh;
+        align-items: center;
+        padding: 50px 20px;
+    }
+
+    .principal1-content {
+        align-items: center;
+        text-align: center;
+    }
+
+    .principal2 img {
+        margin: 0 auto;
+        max-width: 80%;
+    }
+
+    .part2 {
+        padding: 0 50px;
+    }
+
+    .otro2 {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .todo {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .dentro-todo {
+        margin-bottom: 30px;
+        width: 100%;
+        max-width: 500px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 20px;
+        padding: 30px 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        width: 100%;
+        padding: 10px 0;
+    }
+
+    .navbar a {
+        text-align: center;
+        width: 100%;
+        padding: 10px 20px;
+        box-sizing: border-box;
+        justify-content: center;
+    }
+
+    header {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .principal1 .titulo1 {
+        font-size: 60px;
+    }
+
+    .principal1 p {
+        font-size: 20px;
+    }
+
+    .botones {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .segunda-parte h2 {
+        font-size: 40px;
+    }
+
+    .content-parte2 h3 {
+        font-size: 30px;
+    }
+
+    .texto h2 {
+        font-size: 40px;
+    }
+
+    .texto p {
+        font-size: 16px;
+    }
+}
+
+@media (max-width: 576px) {
+    .navbar {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        width: 100%;
+        padding: 10px 0;
+    }
+
+    .navbar a {
+        width: 100%;
+        padding: 10px 20px;
+        box-sizing: border-box;
+    }
+
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .principal1 .titulo1 {
+        font-size: 40px;
+    }
+
+    .principal1 p {
+        font-size: 16px;
+    }
+
+    .download,
+    .features {
+        padding: 10px 20px;
+        font-size: 16px;
+    }
+
+    .segunda-parte h2 {
+        font-size: 32px;
+    }
+
+    .part2 {
+        padding: 0 20px;
+    }
+
+    .otro2 img {
+        max-width: 100%;
+    }
+
+    .texto {
+        padding: 0 20px;
+    }
+
+    .texto h2 {
+        font-size: 32px;
+    }
+} 
