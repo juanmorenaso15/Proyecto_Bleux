@@ -359,7 +359,7 @@ footer .icon {
 }
 
 
-/* @media (max-width: 1200px) {
+@media (max-width: 1200px) {
     header {
         padding: 20px 100px;
     }
@@ -531,4 +531,4 @@ footer .icon {
     .texto h2 {
         font-size: 32px;
     }
-} */
+} 
